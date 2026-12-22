@@ -78,7 +78,8 @@ async function run(post: Post, forceKind?: "video" | "photo") {
   if (post.type === "poll") {
     const poll = polls.find((p) => !state.usedPolls.includes(pollKey(p.question)));
     if (!poll) return note(`${post.name}: no new polls left`, false);
-    if (mode === "schedule") {
+    // Polls sent only to the test channel stay unused, so the real channels still get them later.
+    if (mode === "schedule" && targets(post.to).some((name) => name !== "test")) {
       state.usedPolls.push(pollKey(poll.question)); // Saved first, so a poll is never sent twice.
       saveState();
     }
