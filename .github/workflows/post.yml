@@ -1,0 +1,53 @@
+name: SKBT posts
+
+on:
+  schedule:
+    # India time = UTC + 5:30. Each post time has a second run 40 minutes later in case GitHub is late.
+    - cron: "30 3 * * *"   # 09:00 good morning
+    - cron: "10 4 * * *"
+    - cron: "15 10 * * *"  # 15:45 session reminder
+    - cron: "55 10 * * *"
+    - cron: "30 12 * * 0,3" # 18:00 website post (Wed, Sun)
+    - cron: "10 13 * * 0,3"
+    - cron: "30 14 * * *"  # 20:00 poll
+    - cron: "10 15 * * *"
+    - cron: "0 17 * * *"   # 22:30 good night
+    - cron: "40 17 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "test = one of each post to the SKBT Test channel only"
+        type: choice
+        options: [test, schedule]
+        default: test
+
+concurrency:
+  group: skbt-posts
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+      - name: Send posts
+        run: bun run.ts
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          MODE: ${{ inputs.mode || 'schedule' }}
+      - name: Remember what was sent
+        if: always()
+        run: |
+          git config user.name "skbt-bot"
+          git config user.email "skbt-bot@users.noreply.github.com"
+          git add state.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update sent-post record"
+            git pull --rebase
+            git push
+          fi

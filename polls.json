@@ -1,0 +1,542 @@
+[
+  {
+    "question": "आज आपका दिन कैसा रहा? 📊",
+    "options": [
+      "Profit में",
+      "Loss में",
+      "बराबर रहा",
+      "आज trade नहीं किया"
+    ]
+  },
+  {
+    "question": "आप कितने समय से trading कर रहे हैं?",
+    "options": [
+      "3 महीने से कम",
+      "3 से 12 महीने",
+      "1 से 3 साल",
+      "3 साल से ज़्यादा"
+    ]
+  },
+  {
+    "question": "एक दिन में आप कितने trade लेते हैं?",
+    "options": [
+      "1-3",
+      "4-7",
+      "8-15",
+      "15 से ज़्यादा"
+    ]
+  },
+  {
+    "question": "एक trade में balance का कितना हिस्सा लगाते हैं?",
+    "options": [
+      "1-2%",
+      "3-5%",
+      "6-10%",
+      "10% से ज़्यादा"
+    ]
+  },
+  {
+    "question": "सबसे ज़्यादा कौन-सा timeframe देखते हैं?",
+    "options": [
+      "1 minute",
+      "5 minute",
+      "15 minute",
+      "1 hour या ऊपर"
+    ]
+  },
+  {
+    "question": "क्या आप अपने trades लिखकर रखते हैं?",
+    "options": [
+      "हाँ, हर trade",
+      "कभी-कभी",
+      "नहीं",
+      "अब शुरू करूँगा"
+    ]
+  },
+  {
+    "question": "Trading के लिए दिन का कौन-सा समय पसंद है?",
+    "options": [
+      "सुबह",
+      "दोपहर",
+      "शाम",
+      "रात"
+    ]
+  },
+  {
+    "question": "कौन-सा indicator सबसे ज़्यादा इस्तेमाल करते हैं?",
+    "options": [
+      "EMA",
+      "RSI",
+      "MACD",
+      "कोई नहीं, सिर्फ price action"
+    ]
+  },
+  {
+    "question": "क्या आपने पहले demo account पर practice की थी?",
+    "options": [
+      "हाँ, 1 महीने से ज़्यादा",
+      "हाँ, कुछ दिन",
+      "नहीं, सीधे real",
+      "अभी demo पर ही हूँ"
+    ]
+  },
+  {
+    "question": "Trading कहाँ से सीखी?",
+    "options": [
+      "YouTube",
+      "किसी दोस्त से",
+      "Course या किताब",
+      "खुद करके"
+    ]
+  },
+  {
+    "question": "आपकी daily loss limit कितनी है?",
+    "options": [
+      "Balance का 2-5%",
+      "Balance का 6-10%",
+      "10% से ज़्यादा",
+      "कोई limit नहीं"
+    ]
+  },
+  {
+    "question": "Trade किस device पर लेते हैं?",
+    "options": [
+      "Mobile",
+      "Laptop",
+      "Desktop",
+      "Tablet"
+    ]
+  },
+  {
+    "question": "बड़ी news के समय आप क्या करते हैं?",
+    "options": [
+      "Trade नहीं लेता",
+      "छोटा trade लेता हूँ",
+      "News पर ही trade लेता हूँ",
+      "News देखता ही नहीं"
+    ]
+  },
+  {
+    "question": "Trading में सबसे मुश्किल क्या लगता है?",
+    "options": [
+      "सही entry",
+      "सब्र रखना",
+      "पैसा संभालना",
+      "Trend पहचानना"
+    ]
+  },
+  {
+    "question": "लगातार 3 loss हो जाएँ तो सही कदम कौन-सा है?",
+    "options": [
+      "उस दिन रुक जाना",
+      "Amount बढ़ाना",
+      "दूसरा market पकड़ना",
+      "Strategy तुरंत बदलना"
+    ]
+  },
+  {
+    "question": "Doji candle क्या बताती है?",
+    "options": [
+      "Buyer-seller में बराबरी",
+      "पक्की तेज़ी",
+      "पक्की मंदी",
+      "Market बंद है"
+    ]
+  },
+  {
+    "question": "Support का मतलब क्या है?",
+    "options": [
+      "जहाँ खरीदारी आ सकती है",
+      "जहाँ बिकवाली आ सकती है",
+      "दिन का सबसे ऊँचा भाव",
+      "Broker की मदद"
+    ]
+  },
+  {
+    "question": "Resistance के पास price अक्सर क्या करता है?",
+    "options": [
+      "रुक या पलट सकता है",
+      "हमेशा ऊपर जाता है",
+      "हमेशा नीचे जाता है",
+      "Freeze हो जाता है"
+    ]
+  },
+  {
+    "question": "RSI 70 के ऊपर हो तो उसे क्या कहते हैं?",
+    "options": [
+      "Overbought",
+      "Oversold",
+      "Breakout",
+      "Doji"
+    ]
+  },
+  {
+    "question": "Uptrend की पहचान क्या है?",
+    "options": [
+      "Higher high, higher low",
+      "Lower high, lower low",
+      "सिर्फ हरी candle",
+      "बराबर high-low"
+    ]
+  },
+  {
+    "question": "Hammer candle ज़्यादातर कहाँ काम की मानी जाती है?",
+    "options": [
+      "Downtrend के नीचे",
+      "Uptrend के बीच",
+      "Sideways में",
+      "कहीं भी"
+    ]
+  },
+  {
+    "question": "Candle की wick क्या दिखाती है?",
+    "options": [
+      "High और low तक का सफर",
+      "सिर्फ opening भाव",
+      "सिर्फ closing भाव",
+      "Volume"
+    ]
+  },
+  {
+    "question": "EMA और SMA में फर्क क्या है?",
+    "options": [
+      "EMA नए भाव को ज़्यादा वज़न देता है",
+      "SMA ज़्यादा तेज़ है",
+      "दोनों एक ही हैं",
+      "पता नहीं"
+    ]
+  },
+  {
+    "question": "Fake breakout से बचने का अच्छा तरीका कौन-सा है?",
+    "options": [
+      "Candle close का इंतज़ार",
+      "तुरंत entry",
+      "Amount दोगुना",
+      "Chart न देखना"
+    ]
+  },
+  {
+    "question": "Martingale में सबसे बड़ा खतरा क्या है?",
+    "options": [
+      "कुछ loss में पूरा balance जा सकता है",
+      "Chart धीमा होता है",
+      "Profit पर tax",
+      "कोई खतरा नहीं"
+    ]
+  },
+  {
+    "question": "Sideways market में आप क्या करते हैं?",
+    "options": [
+      "रुक जाता हूँ",
+      "Range पर trade लेता हूँ",
+      "Breakout का इंतज़ार",
+      "पहचान नहीं पाता"
+    ]
+  },
+  {
+    "question": "Risk-reward 1:2 का मतलब क्या है?",
+    "options": [
+      "1 का risk, 2 का target",
+      "2 का risk, 1 का target",
+      "2 trade रोज़",
+      "1 trade 2 बार"
+    ]
+  },
+  {
+    "question": "Engulfing pattern में कितनी candle होती हैं?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "5"
+    ]
+  },
+  {
+    "question": "OTC market क्या है?",
+    "options": [
+      "Broker का अपना भाव वाला market",
+      "सरकारी exchange",
+      "सिर्फ gold market",
+      "पता नहीं"
+    ]
+  },
+  {
+    "question": "Volume बढ़ने का मतलब क्या है?",
+    "options": [
+      "ज़्यादा लोग trade कर रहे हैं",
+      "भाव पक्का बढ़ेगा",
+      "भाव पक्का गिरेगा",
+      "Market बंद होगा"
+    ]
+  },
+  {
+    "question": "चैनल पर किस चीज़ की post ज़्यादा चाहिए?",
+    "options": [
+      "Chart समझाना",
+      "Risk management",
+      "Trade का result",
+      "Live session"
+    ]
+  },
+  {
+    "question": "Live session कितनी देर का होना चाहिए?",
+    "options": [
+      "15 मिनट",
+      "30 मिनट",
+      "1 घंटा",
+      "1 घंटे से ज़्यादा"
+    ]
+  },
+  {
+    "question": "Live session किस समय रखें?",
+    "options": [
+      "सुबह 10 बजे",
+      "दोपहर 2 बजे",
+      "शाम 6 बजे",
+      "रात 9 बजे"
+    ]
+  },
+  {
+    "question": "सीखने का कौन-सा तरीका पसंद है?",
+    "options": [
+      "छोटे video",
+      "लंबे video",
+      "Text और photo",
+      "Live class"
+    ]
+  },
+  {
+    "question": "अगला topic कौन-सा समझाएँ?",
+    "options": [
+      "Support-resistance",
+      "Candlestick pattern",
+      "EMA setup",
+      "Money management"
+    ]
+  },
+  {
+    "question": "Website में सबसे काम की चीज़ क्या लगी?",
+    "options": [
+      "Signals",
+      "Results",
+      "Live quiz",
+      "अभी देखी नहीं"
+    ]
+  },
+  {
+    "question": "हमारे चैनल से कब जुड़े?",
+    "options": [
+      "इसी महीने",
+      "1-6 महीने पहले",
+      "6-12 महीने पहले",
+      "1 साल से ज़्यादा"
+    ]
+  },
+  {
+    "question": "Quiz किस level का चाहिए?",
+    "options": [
+      "आसान",
+      "Medium",
+      "कठिन",
+      "Mix"
+    ]
+  },
+  {
+    "question": "हफ्ते में कितने दिन trade करते हैं?",
+    "options": [
+      "1-2 दिन",
+      "3-4 दिन",
+      "5 दिन",
+      "रोज़"
+    ]
+  },
+  {
+    "question": "Signal मिलने पर आप क्या करते हैं?",
+    "options": [
+      "पहले खुद chart देखता हूँ",
+      "सीधे trade लेता हूँ",
+      "सिर्फ सीखने के लिए देखता हूँ",
+      "Demo पर आज़माता हूँ"
+    ]
+  },
+  {
+    "question": "Trading आपके लिए क्या है?",
+    "options": [
+      "सीखने का शौक",
+      "Part-time काम",
+      "Full-time काम",
+      "अभी समझ रहा हूँ"
+    ]
+  },
+  {
+    "question": "Profit होने पर क्या करते हैं?",
+    "options": [
+      "निकाल लेता हूँ",
+      "आधा निकालता हूँ",
+      "Account में छोड़ता हूँ",
+      "उसी से बड़ा trade"
+    ]
+  },
+  {
+    "question": "Trade लेने से पहले कितनी चीज़ें check करते हैं?",
+    "options": [
+      "1",
+      "2",
+      "3 या ज़्यादा",
+      "बस feeling से"
+    ]
+  },
+  {
+    "question": "डर के कारण कभी अच्छा setup छोड़ा है?",
+    "options": [
+      "कई बार",
+      "एक-दो बार",
+      "कभी नहीं",
+      "याद नहीं"
+    ]
+  },
+  {
+    "question": "लालच में बिना setup के trade कब लिया?",
+    "options": [
+      "आज",
+      "इस हफ्ते",
+      "बहुत पहले",
+      "कभी नहीं"
+    ]
+  },
+  {
+    "question": "Target पूरा होने के बाद क्या करते हैं?",
+    "options": [
+      "Screen बंद",
+      "एक और trade",
+      "Session चलता रहता है",
+      "Target रखता ही नहीं"
+    ]
+  },
+  {
+    "question": "सबसे ज़्यादा कौन-सा market देखते हैं?",
+    "options": [
+      "Currency pairs",
+      "Crypto",
+      "Gold",
+      "Indices"
+    ]
+  },
+  {
+    "question": "Strategy को कितने trade के बाद परखना चाहिए?",
+    "options": [
+      "5",
+      "20",
+      "50",
+      "100 या ज़्यादा"
+    ]
+  },
+  {
+    "question": "Win rate 60% हो तो क्या loss में रह सकते हैं?",
+    "options": [
+      "हाँ, अगर loss बड़े हों",
+      "नहीं, कभी नहीं",
+      "सिर्फ demo में",
+      "पता नहीं"
+    ]
+  },
+  {
+    "question": "नींद पूरी न हो तो trade करते हैं?",
+    "options": [
+      "नहीं",
+      "हाँ",
+      "छोटा trade",
+      "कभी सोचा नहीं"
+    ]
+  },
+  {
+    "question": "हफ्ते के अंत में अपने trades दोबारा देखते हैं?",
+    "options": [
+      "हर हफ्ते",
+      "महीने में एक बार",
+      "कभी-कभी",
+      "कभी नहीं"
+    ]
+  },
+  {
+    "question": "2025 और 2026 में आपकी trading में क्या बदला?",
+    "options": [
+      "ज़्यादा discipline",
+      "नई strategy",
+      "कम trade",
+      "कुछ नहीं"
+    ]
+  },
+  {
+    "question": "नए trader को पहली सलाह क्या देंगे?",
+    "options": [
+      "पहले demo करो",
+      "छोटा amount रखो",
+      "जल्दी मत करो",
+      "पहले सीखो, फिर पैसा लगाओ"
+    ]
+  },
+  {
+    "question": "Chart पर एक साथ कितने indicator रखते हैं?",
+    "options": [
+      "0",
+      "1-2",
+      "3-4",
+      "5 या ज़्यादा"
+    ]
+  },
+  {
+    "question": "Trendline बनाने के लिए कम से कम कितने point चाहिए?",
+    "options": [
+      "1",
+      "2",
+      "5",
+      "10"
+    ]
+  },
+  {
+    "question": "Bollinger Bands सिकुड़ें तो क्या मतलब है?",
+    "options": [
+      "Volatility कम है",
+      "Trend पक्का है",
+      "Volume ज़्यादा है",
+      "Broker बंद है"
+    ]
+  },
+  {
+    "question": "Round number (जैसे 1.1000) पर अक्सर क्या होता है?",
+    "options": [
+      "Price रुक या पलट सकता है",
+      "कुछ खास नहीं",
+      "हमेशा breakout",
+      "Chart रुकता है"
+    ]
+  },
+  {
+    "question": "Trading के बारे में घर वालों को पता है?",
+    "options": [
+      "हाँ, support करते हैं",
+      "हाँ, पर मना करते हैं",
+      "नहीं बताया",
+      "वे भी trading करते हैं"
+    ]
+  },
+  {
+    "question": "इस महीने आपका focus क्या है?",
+    "options": [
+      "सीखना",
+      "Loss कम करना",
+      "Discipline",
+      "Trades लिखना"
+    ]
+  },
+  {
+    "question": "एक शब्द में, अच्छा trader कैसा होता है?",
+    "options": [
+      "सब्र वाला",
+      "तेज़",
+      "निडर",
+      "अनुशासित"
+    ]
+  }
+]
