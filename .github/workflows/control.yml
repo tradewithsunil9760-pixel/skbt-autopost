@@ -1,0 +1,72 @@
+name: SKBT Control
+
+on:
+  workflow_dispatch:
+    inputs:
+      auto:
+        description: "ऑटो पोस्टिंग (सब कुछ)"
+        type: choice
+        options: ["बदलाव नहीं", "चालू", "बंद"]
+        default: "बदलाव नहीं"
+      post:
+        description: "कौन सी पोस्ट बदलनी है"
+        type: choice
+        options: ["Good morning", "Session reminder", "Website post", "Evening poll", "Good night", "सभी पोस्ट"]
+        default: "Good morning"
+      where:
+        description: "कहाँ भेजनी है"
+        type: choice
+        options: ["बदलाव नहीं", "Test चैनल", "पब्लिक चैनल", "VIP चैनल", "पब्लिक + VIP"]
+        default: "बदलाव नहीं"
+      time:
+        description: "नया समय (जैसे 09:00 या 21:30) - खाली छोड़ें तो नहीं बदलेगा"
+        type: string
+        required: false
+      on_off:
+        description: "यह पोस्ट चालू / बंद"
+        type: choice
+        options: ["बदलाव नहीं", "चालू", "बंद"]
+        default: "बदलाव नहीं"
+      test:
+        description: "बदलाव के बाद Test चैनल में एक-एक पोस्ट भेजकर दिखाएँ"
+        type: boolean
+        default: false
+
+concurrency:
+  group: skbt-posts
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  change:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+      - name: Change settings
+        run: bun change.ts
+        env:
+          AUTO: ${{ inputs.auto }}
+          POST: ${{ inputs.post }}
+          WHERE: ${{ inputs.where }}
+          TIME: ${{ inputs.time }}
+          ON_OFF: ${{ inputs.on_off }}
+      - name: Save
+        run: |
+          git config user.name "skbt-bot"
+          git config user.email "skbt-bot@users.noreply.github.com"
+          git add posts.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Change settings from SKBT Control"
+            git pull --rebase
+            git push
+          fi
+      - name: Test in the SKBT Test channel
+        if: ${{ inputs.test }}
+        run: bun run.ts
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          MODE: test

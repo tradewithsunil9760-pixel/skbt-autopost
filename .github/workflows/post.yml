@@ -2,17 +2,9 @@ name: SKBT posts
 
 on:
   schedule:
-    # India time = UTC + 5:30. Written by the SKBT control panel.
-    - cron: "30 3 * * *" # 09:00 Good morning
-    - cron: "10 4 * * *" # backup
-    - cron: "15 10 * * *" # 15:45 Session reminder
-    - cron: "55 10 * * *" # backup
-    - cron: "30 12 * * 0,3" # 18:00 Website post
-    - cron: "10 13 * * 0,3" # backup
-    - cron: "30 14 * * *" # 20:00 Evening poll
-    - cron: "10 15 * * *" # backup
-    - cron: "0 17 * * *" # 22:30 Good night
-    - cron: "40 17 * * *" # backup
+    # Checks every 30 minutes, 05:30 to 00:00 India time. Post times live in posts.json only,
+    # so any time can be changed without touching this file.
+    - cron: "0,30 0-18 * * *"
   workflow_dispatch:
     inputs:
       mode:
