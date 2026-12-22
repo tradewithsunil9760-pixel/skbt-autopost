@@ -2,17 +2,17 @@ name: SKBT posts
 
 on:
   schedule:
-    # India time = UTC + 5:30. Each post time has a second run 40 minutes later in case GitHub is late.
-    - cron: "30 3 * * *"   # 09:00 good morning
-    - cron: "10 4 * * *"
-    - cron: "15 10 * * *"  # 15:45 session reminder
-    - cron: "55 10 * * *"
-    - cron: "30 12 * * 0,3" # 18:00 website post (Wed, Sun)
-    - cron: "10 13 * * 0,3"
-    - cron: "30 14 * * *"  # 20:00 poll
-    - cron: "10 15 * * *"
-    - cron: "0 17 * * *"   # 22:30 good night
-    - cron: "40 17 * * *"
+    # India time = UTC + 5:30. Written by the SKBT control panel.
+    - cron: "30 3 * * *" # 09:00 Good morning
+    - cron: "10 4 * * *" # backup
+    - cron: "15 10 * * *" # 15:45 Session reminder
+    - cron: "55 10 * * *" # backup
+    - cron: "30 12 * * 0,3" # 18:00 Website post
+    - cron: "10 13 * * 0,3" # backup
+    - cron: "30 14 * * *" # 20:00 Evening poll
+    - cron: "10 15 * * *" # backup
+    - cron: "0 17 * * *" # 22:30 Good night
+    - cron: "40 17 * * *" # backup
   workflow_dispatch:
     inputs:
       mode:
