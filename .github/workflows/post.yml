@@ -2,9 +2,9 @@ name: SKBT posts
 
 on:
   schedule:
-    # Checks every 30 minutes, 05:30 to 00:00 India time. Post times live in posts.json only,
+    # Checks every 30 minutes (at :07 and :37, when GitHub is less busy), 05:37 to 00:07 India time. Post times live in posts.json only,
     # so any time can be changed without touching this file.
-    - cron: "0,30 0-18 * * *"
+    - cron: "7,37 0-18 * * *"
   workflow_dispatch:
     inputs:
       mode:

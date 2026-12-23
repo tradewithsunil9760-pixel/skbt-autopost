@@ -1,7 +1,7 @@
 {
   "live": true,
   "timezone": "Asia/Kolkata",
-  "lateLimitMinutes": 120,
+  "lateLimitMinutes": 150,
   "videoShare": 0.8,
   "channels": {
     "public": "-1001894115463",
