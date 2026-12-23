@@ -10,7 +10,7 @@ on:
       mode:
         description: "test = one of each post to the SKBT Test channel only"
         type: choice
-        options: [test, schedule]
+        options: [test, schedule, check]
         default: test
 
 concurrency:
@@ -28,7 +28,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: oven-sh/setup-bun@v2
       - name: Send posts
-        run: bun run.ts
+        run: bun ${{ inputs.mode == 'check' && 'check.ts' || 'run.ts' }}
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           MODE: ${{ inputs.mode || 'schedule' }}
