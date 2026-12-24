@@ -2,19 +2,23 @@
   "lastRun": {
     "morning": "2026-12-24",
     "session": "2026-12-24",
-    "poll": "2026-12-24"
+    "poll": "2026-12-24",
+    "night": "2026-12-24"
   },
   "next": {
     "morning": 2,
-    "session": 1
+    "session": 1,
+    "night": 1
   },
-  "videoNext": 15,
+  "videoNext": 16,
   "usedPolls": [
     "आपकोअभीतककुलकितनाप्रॉफिटहुआ",
     "tradingमेंआपकीसबसेबड़ीगलतीकौनसीरही",
     "आजआपकादिनकैसारहा"
   ],
   "log": [
+    "2026-12-24T17:00:04.671Z ERR Good night → vip: Bad Request: chat not found",
+    "2026-12-24T17:00:03.855Z OK Good night → public (video 16.mp4)",
     "2026-12-24T14:30:01.875Z ERR Evening poll → vip: Bad Request: chat not found",
     "2026-12-24T14:30:01.602Z OK Evening poll → public: आज आपका दिन कैसा रहा? 📊",
     "2026-12-24T10:15:06.671Z ERR Session reminder → vip: Bad Request: chat not found",
