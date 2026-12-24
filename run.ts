@@ -1,4 +1,4 @@
-// Posts the day's SKBT posts to Telegram. GitHub runs this on a timer (see .github/workflows/post.yml),
+// Posts the day's SKBT posts to Telegram. GitHub runs this from .github/workflows/keeper.yml,
 // so it works while the user's computer is off.
 //   MODE=schedule  send what is due now, once a day each, and remember it in state.json
 //   MODE=test      send one of each kind to the test channel only, remember nothing

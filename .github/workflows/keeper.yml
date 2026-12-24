@@ -1,0 +1,61 @@
+name: SKBT keeper
+
+# Waits for the next post time, sends it, then starts itself again for the one after.
+# GitHub's own timer often skips runs, so it is only a backup that restarts the chain if it ever stops.
+on:
+  schedule:
+    - cron: "23 */4 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: skbt-keeper
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  keep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+      - name: Wait for the next post time
+        run: |
+          start=$(date +%s)
+          while true; do
+            git pull -q --rebase || true
+            left=$(bun wait.ts)
+            echo "$(date -u +%H:%M) UTC: next post in $((left / 60)) min"
+            [ "$left" -le 0 ] && break
+            used=$(( $(date +%s) - start ))
+            [ $(( used + 60 )) -ge 19800 ] && { echo "Hand over to a fresh run"; exit 0; }
+            nap=$left; [ $nap -gt 600 ] && nap=600
+            [ $(( used + nap )) -gt 19800 ] && nap=$(( 19800 - used ))
+            sleep $nap
+          done
+          echo "due=1" >> "$GITHUB_ENV"
+      - name: Send posts
+        if: env.due == '1'
+        run: bun run.ts
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          MODE: schedule
+      - name: Remember what was sent
+        if: always() && env.due == '1'
+        run: |
+          git config user.name "skbt-bot"
+          git config user.email "skbt-bot@users.noreply.github.com"
+          git add state.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update sent-post record"
+            git pull --rebase
+            git push
+          fi
+      - name: Start the next wait
+        if: always()
+        run: gh workflow run keeper.yml --repo "$GITHUB_REPOSITORY"
+        env:
+          GH_TOKEN: ${{ github.token }}
