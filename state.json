@@ -3,12 +3,12 @@
     "morning": "2026-12-25",
     "session": "2026-12-25",
     "poll": "2026-12-25",
-    "night": "2026-12-24"
+    "night": "2026-12-25"
   },
   "next": {
     "morning": 3,
     "session": 1,
-    "night": 1
+    "night": 2
   },
   "videoNext": 18,
   "usedPolls": [
@@ -18,6 +18,8 @@
     "आपकितनेसमयसेtradingकररहेहैं"
   ],
   "log": [
+    "2026-12-25T17:00:04.633Z ERR Good night → vip: Forbidden: bot is not a member of the channel chat",
+    "2026-12-25T17:00:03.841Z OK Good night → public (photo 2.png)",
     "2026-12-25T14:30:01.528Z ERR Evening poll → vip: Forbidden: bot is not a member of the channel chat",
     "2026-12-25T14:30:01.438Z OK Evening poll → public: आप कितने समय से trading कर रहे हैं?",
     "2026-12-25T10:15:04.196Z ERR Session reminder → vip: Forbidden: bot is not a member of the channel chat",
