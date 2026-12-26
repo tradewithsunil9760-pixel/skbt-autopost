@@ -1,7 +1,7 @@
 {
   "lastRun": {
     "morning": "2026-12-26",
-    "session": "2026-12-25",
+    "session": "2026-12-26",
     "poll": "2026-12-25",
     "night": "2026-12-25"
   },
@@ -10,7 +10,7 @@
     "session": 1,
     "night": 2
   },
-  "videoNext": 19,
+  "videoNext": 20,
   "usedPolls": [
     "आपकोअभीतककुलकितनाप्रॉफिटहुआ",
     "tradingमेंआपकीसबसेबड़ीगलतीकौनसीरही",
@@ -18,6 +18,8 @@
     "आपकितनेसमयसेtradingकररहेहैं"
   ],
   "log": [
+    "2026-12-26T10:15:03.341Z ERR Session reminder → vip: Forbidden: bot is not a member of the channel chat",
+    "2026-12-26T10:15:02.772Z OK Session reminder → public (video 4.mp4)",
     "2026-12-26T03:30:05.729Z ERR Good morning → vip: Bad Request: chat not found",
     "2026-12-26T03:30:04.527Z OK Good morning → public (video 3.mp4)",
     "2026-12-25T17:00:04.633Z ERR Good night → vip: Forbidden: bot is not a member of the channel chat",
