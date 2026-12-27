@@ -12,7 +12,7 @@
     {
       "id": "morning",
       "name": "Good morning",
-      "on": true,
+      "on": false,
       "to": "both",
       "time": "09:00",
       "days": [
@@ -34,7 +34,8 @@
         "☀️ Good Morning Traders!\nRukna bhi ek faisla hai. Setup saaf na ho toh trade skip karo, market kal bhi khulega.\n👑 Sahi setup pehchanna seekho, VIP join karo 👇\n🌐 https://skbt.netlify.app\n📲 Quotex account is link se banao: https://broker-qx.pro/?lid=2410429 (minimum $20 deposit, hamara partner link)\n📌 Smart rule: sirf utna lagao jitna afford kar sako.",
         "☀️ Good Morning Traders!\nPehle demo, phir asli. Nayi strategy pehle practice karo, paisa baad mein lagao.\n👑 Live session aur quiz ke saath seekho, VIP join karo 👇\n🌐 https://skbt.netlify.app\n📲 Quotex account is link se banao: https://broker-qx.pro/?lid=2410429 (minimum $20 deposit, hamara partner link)\n📌 Smart rule: sirf utna lagao jitna afford kar sako.",
         "☀️ Good Morning Traders!\nUdhaar ya ghar kharch ke paise se trading kabhi nahi. Sirf woh paisa lagao jo kho sako.\n👑 Smart aur safe trading ke liye VIP join karo 👇\n🌐 https://skbt.netlify.app\n📲 Quotex account is link se banao: https://broker-qx.pro/?lid=2410429 (minimum $20 deposit, hamara partner link)\n📌 Smart rule: sirf utna lagao jitna afford kar sako."
-      ]
+      ],
+      "gapDays": 1
     },
     {
       "id": "session",
@@ -55,7 +56,8 @@
       "photos": "session",
       "texts": [
         "⏰ Live session 15 minute mein shuru!\nKaun kaun aa raha hai? 🔥 daba ke batao.\n👑 Abhi VIP mein nahi ho? Yahan se join karo 👇\n🌐 https://skbt.netlify.app\n📲 Quotex account is link se banao: https://broker-qx.pro/?lid=2410429 (minimum $20 deposit, hamara partner link)\n📌 Smart rule: sirf utna lagao jitna afford kar sako."
-      ]
+      ],
+      "gapDays": 1
     },
     {
       "id": "website",
@@ -71,7 +73,8 @@
       "photos": "website",
       "texts": [
         "🌐 SKBT ki website: https://skbt.netlify.app\n✅ Roz ke VIP signals\n✅ Har trade ka khula result, Win bhi Loss bhi\n✅ Har hafte tournament series\n✅ Live quiz\n👑 VIP join karne ke liye:\n📲 Quotex account is link se banao: https://broker-qx.pro/?lid=2410429 (minimum $20 deposit, hamara partner link)\nPhir apna Trader ID website par bhejo.\n📌 Smart rule: sirf utna lagao jitna afford kar sako."
-      ]
+      ],
+      "gapDays": 1
     },
     {
       "id": "poll",
@@ -88,7 +91,8 @@
         5,
         6
       ],
-      "type": "poll"
+      "type": "poll",
+      "gapDays": 1
     },
     {
       "id": "night",
@@ -115,7 +119,8 @@
         "🌙 Good Night Traders!\nScreen band, dimaag shaant. Thaka hua dimaag achhe faisle nahi leta.\n👑 Fresh dimaag ke saath kal VIP mein milte hain 👇\n🌐 https://skbt.netlify.app\n📲 Quotex account is link se banao: https://broker-qx.pro/?lid=2410429 (minimum $20 deposit, hamara partner link)\n📌 Smart rule: sirf utna lagao jitna afford kar sako.",
         "🌙 Good Night Traders!\nDheere chalo, tike raho. Jaldi ki daud mein account khatam hote hain.\n👑 Lambi race ke traders ke liye: SKBT VIP 👇\n🌐 https://skbt.netlify.app\n📲 Quotex account is link se banao: https://broker-qx.pro/?lid=2410429 (minimum $20 deposit, hamara partner link)\n📌 Smart rule: sirf utna lagao jitna afford kar sako.",
         "🌙 Good Night Traders!\nPehle hunar, phir paisa. Roz thoda seekhna hi asli investment hai.\n👑 Roz seekhne ke liye VIP join karo 👇\n🌐 https://skbt.netlify.app\n📲 Quotex account is link se banao: https://broker-qx.pro/?lid=2410429 (minimum $20 deposit, hamara partner link)\n📌 Smart rule: sirf utna lagao jitna afford kar sako."
-      ]
+      ],
+      "gapDays": 1
     }
   ]
 }

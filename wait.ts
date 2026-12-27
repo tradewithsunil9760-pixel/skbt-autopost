@@ -27,6 +27,8 @@ if (config.live) {
     const at = h * 3600 + m * 60;
     for (let offset = 0; offset < 8; offset++) {
       if (!post.days.includes((weekday + offset) % 7)) continue;
+      const last = state.lastRun[post.id];
+      if (post.gapDays && last && dayNumber(today) + offset - dayNumber(last) <= post.gapDays) continue;
       if (offset === 0) {
         if (state.lastRun[post.id] === today) continue;
         const late = nowSeconds - at;
@@ -39,3 +41,7 @@ if (config.live) {
   }
 }
 console.log(Math.max(0, best));
+function dayNumber(day: string) {
+  const [y, m, d] = day.split("-").map(Number);
+  return Date.UTC(y, m - 1, d) / 86400000;
+}

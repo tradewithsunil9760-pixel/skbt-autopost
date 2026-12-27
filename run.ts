@@ -5,7 +5,7 @@
 import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { basename, join } from "node:path";
 
-type Post = { id: string; name: string; on: boolean; to: string; time: string; days: number[]; type: "text" | "poll"; photos?: string; texts?: string[] };
+type Post = { id: string; name: string; on: boolean; to: string; time: string; days: number[]; gapDays?: number; type: "text" | "poll"; photos?: string; texts?: string[] };
 type Config = { live: boolean; timezone: string; lateLimitMinutes: number; videoShare: number; channels: Record<string, string>; posts: Post[] };
 type State = { lastRun: Record<string, string>; next: Record<string, number>; videoNext: number; usedPolls: string[]; log: string[] };
 
@@ -133,6 +133,8 @@ if (mode === "test") {
     const late = now.minutes - (hours * 60 + minutes);
     if (!post.on || !post.days.includes(now.weekday) || late < 0 || late > config.lateLimitMinutes) continue;
     if (state.lastRun[post.id] === now.day) continue;
+    // gapDays: 1 means a day off after each post (every other day).
+    if (post.gapDays && state.lastRun[post.id] && dayNumber(now.day) - dayNumber(state.lastRun[post.id]) <= post.gapDays) continue;
     state.lastRun[post.id] = now.day;
     saveState();
     await run(post);
@@ -140,3 +142,7 @@ if (mode === "test") {
   saveState();
 }
 if (failures) process.exit(1);
+function dayNumber(day: string) {
+  const [y, m, d] = day.split("-").map(Number);
+  return Date.UTC(y, m - 1, d) / 86400000;
+}
