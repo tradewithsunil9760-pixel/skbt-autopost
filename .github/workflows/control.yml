@@ -11,7 +11,7 @@ on:
       post:
         description: "कौन सी पोस्ट बदलनी है"
         type: choice
-        options: ["Good morning", "Session reminder", "Website post", "Evening poll", "Good night", "सभी पोस्ट"]
+        options: ["Good morning", "Session reminder", "Website post", "Evening poll", "Join VIP Now", "सभी पोस्ट"]
         default: "Good morning"
       where:
         description: "कहाँ भेजनी है"

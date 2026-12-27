@@ -96,10 +96,10 @@
     },
     {
       "id": "night",
-      "name": "Good night",
+      "name": "Join VIP Now",
       "on": true,
       "to": "both",
-      "time": "22:30",
+      "time": "22:00",
       "days": [
         0,
         1,
@@ -112,15 +112,14 @@
       "type": "text",
       "photos": "night",
       "texts": [
-        "🌙 Good Night Traders!\nSabr hi asli taakat hai. Aaj galat trade nahi liya, yeh bhi ek jeet hai.\n👑 Kal ke signals ke liye abhi VIP join karo 👇\n🌐 https://skbt.netlify.app\n📲 Quotex account is link se banao: https://broker-qx.pro/?lid=2410429 (minimum $20 deposit, hamara partner link)\n📌 Smart rule: sirf utna lagao jitna afford kar sako.",
-        "🌙 Good Night Traders!\nAaj ka chart band, kal naya mauka. Market kahin nahi ja raha, aaram se soiye.\n👑 Kal subah se VIP mein saath trade karo 👇\n🌐 https://skbt.netlify.app\n📲 Quotex account is link se banao: https://broker-qx.pro/?lid=2410429 (minimum $20 deposit, hamara partner link)\n📌 Smart rule: sirf utna lagao jitna afford kar sako.",
-        "🌙 Good Night Traders!\nDiscipline ek din mein nahi banta, roz ke chhote faislon se banta hai.\n👑 Discipline wali team chahiye? VIP join karo 👇\n🌐 https://skbt.netlify.app\n📲 Quotex account is link se banao: https://broker-qx.pro/?lid=2410429 (minimum $20 deposit, hamara partner link)\n📌 Smart rule: sirf utna lagao jitna afford kar sako.",
-        "🌙 Good Night Traders!\nAaj ki galti, kal ki seekh. Sone se pehle ek line mein likh lo kya galat hua.\n👑 VIP mein har trade ka khula result milta hai 👇\n🌐 https://skbt.netlify.app\n📲 Quotex account is link se banao: https://broker-qx.pro/?lid=2410429 (minimum $20 deposit, hamara partner link)\n📌 Smart rule: sirf utna lagao jitna afford kar sako.",
-        "🌙 Good Night Traders!\nScreen band, dimaag shaant. Thaka hua dimaag achhe faisle nahi leta.\n👑 Fresh dimaag ke saath kal VIP mein milte hain 👇\n🌐 https://skbt.netlify.app\n📲 Quotex account is link se banao: https://broker-qx.pro/?lid=2410429 (minimum $20 deposit, hamara partner link)\n📌 Smart rule: sirf utna lagao jitna afford kar sako.",
-        "🌙 Good Night Traders!\nDheere chalo, tike raho. Jaldi ki daud mein account khatam hote hain.\n👑 Lambi race ke traders ke liye: SKBT VIP 👇\n🌐 https://skbt.netlify.app\n📲 Quotex account is link se banao: https://broker-qx.pro/?lid=2410429 (minimum $20 deposit, hamara partner link)\n📌 Smart rule: sirf utna lagao jitna afford kar sako.",
-        "🌙 Good Night Traders!\nPehle hunar, phir paisa. Roz thoda seekhna hi asli investment hai.\n👑 Roz seekhne ke liye VIP join karo 👇\n🌐 https://skbt.netlify.app\n📲 Quotex account is link se banao: https://broker-qx.pro/?lid=2410429 (minimum $20 deposit, hamara partner link)\n📌 Smart rule: sirf utna lagao jitna afford kar sako."
-      ],
-      "gapDays": 1
+        "👑 Join VIP Now! Daily sure-shot sessions aur expert guidance, abhi join karo 👇\n🌐 https://skbt.netlify.app",
+        "💎 Join VIP Now! Kal ki winning trades ke liye aaj hi VIP lo 👇\n🌐 https://skbt.netlify.app",
+        "🔥 Join VIP Now! Smart traders VIP mein hain, ab aapki baari hai 👇\n🌐 https://skbt.netlify.app",
+        "🚀 Join VIP Now! Har din live signals, discipline aur profit ka plan 👇\n🌐 https://skbt.netlify.app",
+        "👑 Join VIP Now! Seats limited hain, aaj hi apni jagah pakki karo 👇\n🌐 https://skbt.netlify.app",
+        "💰 Join VIP Now! Akele mat trade karo, SKBT VIP family ke saath badho 👇\n🌐 https://skbt.netlify.app",
+        "⚡ Join VIP Now! Sapne bade hain toh tayyari bhi VIP wali chahiye 👇\n🌐 https://skbt.netlify.app"
+      ]
     }
   ]
 }
