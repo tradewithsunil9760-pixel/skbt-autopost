@@ -3,13 +3,13 @@
     "morning": "2026-12-27",
     "session": "2026-12-27",
     "poll": "2026-12-27",
-    "night": "2026-12-27",
+    "night": "2026-12-28",
     "website": "2026-12-27"
   },
   "next": {
     "morning": 5,
     "session": 1,
-    "night": 4,
+    "night": 5,
     "website": 1
   },
   "videoNext": 31,
@@ -22,6 +22,8 @@
     "एकtradeमेंbalanceकाकितनाहिस्सालगातेहैं"
   ],
   "log": [
+    "2026-12-28T16:30:03.571Z ERR Join VIP Now → vip: Forbidden: bot is not a member of the channel chat",
+    "2026-12-28T16:30:02.991Z OK Join VIP Now → public (photo 5.png)",
     "2026-12-27T17:00:05.876Z ERR Good night → vip: Forbidden: bot is not a member of the channel chat",
     "2026-12-27T17:00:04.941Z OK Good night → public (video 9.mp4)",
     "2026-12-27T14:30:01.312Z ERR Evening poll → vip: Forbidden: bot is not a member of the channel chat",
