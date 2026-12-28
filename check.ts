@@ -14,3 +14,16 @@ for (const [name, chat] of Object.entries(config.channels)) {
     console.log(`ERR ${name}: no answer from Telegram`);
   }
 }
+
+// Channels the bot was recently added to (helps find a wrong channel id).
+try {
+  const u: any = await (await fetch(`https://api.telegram.org/bot${token}/getUpdates?allowed_updates=["my_chat_member"]`)).json();
+  const seen = new Map<string, string>();
+  for (const x of u.result ?? []) {
+    const m = x.my_chat_member;
+    if (m) seen.set(String(m.chat.id), `${m.chat.title} -> ${m.new_chat_member.status}`);
+  }
+  if (!u.ok) console.log(`updates: ${u.description}`);
+  for (const [id, s] of seen) console.log(`seen ${id}: ${s}`);
+  if (u.ok && !seen.size) console.log("seen: none");
+} catch {}
