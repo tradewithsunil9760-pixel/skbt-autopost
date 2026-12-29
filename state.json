@@ -3,13 +3,13 @@
     "morning": "2026-12-27",
     "session": "2026-12-29",
     "poll": "2026-12-29",
-    "night": "2026-12-28",
+    "night": "2026-12-29",
     "website": "2026-12-27"
   },
   "next": {
     "morning": 5,
     "session": 1,
-    "night": 5,
+    "night": 6,
     "website": 1
   },
   "videoNext": 38,
@@ -23,6 +23,8 @@
     "सबसेज़्यादाकौनसाtimeframeदेखतेहैं"
   ],
   "log": [
+    "2026-12-29T16:30:07.272Z ERR Join VIP Now → vip: Bad Request: chat not found",
+    "2026-12-29T16:30:06.035Z OK Join VIP Now → public (photo 6.png)",
     "2026-12-29T14:30:02.458Z ERR Evening poll → vip: Bad Request: chat not found",
     "2026-12-29T14:30:02.123Z OK Evening poll → public: सबसे ज़्यादा कौन-सा timeframe देखते हैं?",
     "2026-12-29T10:15:04.393Z ERR Session reminder → vip: Bad Request: chat not found",
