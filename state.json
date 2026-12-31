@@ -1,7 +1,7 @@
 {
   "lastRun": {
     "morning": "2026-12-27",
-    "session": "2026-12-29",
+    "session": "2026-12-31",
     "poll": "2026-12-29",
     "night": "2026-12-30",
     "website": "2026-12-30"
@@ -12,7 +12,7 @@
     "night": 7,
     "website": 1
   },
-  "videoNext": 40,
+  "videoNext": 41,
   "usedPolls": [
     "आपकोअभीतककुलकितनाप्रॉफिटहुआ",
     "tradingमेंआपकीसबसेबड़ीगलतीकौनसीरही",
@@ -23,6 +23,8 @@
     "सबसेज़्यादाकौनसाtimeframeदेखतेहैं"
   ],
   "log": [
+    "2026-12-31T10:15:02.836Z ERR Session reminder → vip: Bad Request: chat not found",
+    "2026-12-31T10:15:02.218Z OK Session reminder → public (video 9.mp4)",
     "2026-12-30T16:30:04.488Z ERR Join VIP Now → vip: Bad Request: chat not found",
     "2026-12-30T16:30:03.691Z OK Join VIP Now → public (video 8.mp4)",
     "2026-12-30T12:30:05.117Z ERR Quotex post → vip: Bad Request: chat not found",
