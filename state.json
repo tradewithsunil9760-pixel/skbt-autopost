@@ -3,16 +3,16 @@
     "morning": "2026-12-27",
     "session": "2026-12-31",
     "poll": "2026-12-31",
-    "night": "2026-12-31",
+    "night": "2027-01-01",
     "website": "2026-12-30"
   },
   "next": {
     "morning": 5,
     "session": 1,
-    "night": 1,
+    "night": 2,
     "website": 1
   },
-  "videoNext": 42,
+  "videoNext": 43,
   "usedPolls": [
     "आपकोअभीतककुलकितनाप्रॉफिटहुआ",
     "tradingमेंआपकीसबसेबड़ीगलतीकौनसीरही",
@@ -24,6 +24,8 @@
     "क्याआपअपनेtradesलिखकररखतेहैं"
   ],
   "log": [
+    "2027-01-01T16:30:05.637Z ERR Join VIP Now → vip: Forbidden: bot is not a member of the channel chat",
+    "2027-01-01T16:30:04.515Z OK Join VIP Now → public (video 11.mp4)",
     "2026-12-31T16:30:04.703Z ERR Join VIP Now → vip: Forbidden: bot is not a member of the channel chat",
     "2026-12-31T16:30:03.909Z OK Join VIP Now → public (video 10.mp4)",
     "2026-12-31T14:30:01.996Z ERR Evening poll → vip: Forbidden: bot is not a member of the channel chat",
