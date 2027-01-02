@@ -2,7 +2,7 @@
   "lastRun": {
     "morning": "2026-12-27",
     "session": "2027-01-02",
-    "poll": "2026-12-31",
+    "poll": "2027-01-02",
     "night": "2027-01-01",
     "website": "2026-12-30"
   },
@@ -21,9 +21,12 @@
     "एकदिनमेंआपकितनेtradeलेतेहैं",
     "एकtradeमेंbalanceकाकितनाहिस्सालगातेहैं",
     "सबसेज़्यादाकौनसाtimeframeदेखतेहैं",
-    "क्याआपअपनेtradesलिखकररखतेहैं"
+    "क्याआपअपनेtradesलिखकररखतेहैं",
+    "tradingकेलिएदिनकाकौनसासमयपसंदहै"
   ],
   "log": [
+    "2027-01-02T14:30:02.158Z ERR Evening poll → vip: Bad Request: chat not found",
+    "2027-01-02T14:30:01.829Z OK Evening poll → public: Trading के लिए दिन का कौन-सा समय पसंद है?",
     "2027-01-02T10:15:06.622Z ERR Session reminder → vip: Bad Request: chat not found",
     "2027-01-02T10:15:05.154Z OK Session reminder → public (video 12.mp4)",
     "2027-01-01T16:30:05.637Z ERR Join VIP Now → vip: Forbidden: bot is not a member of the channel chat",
