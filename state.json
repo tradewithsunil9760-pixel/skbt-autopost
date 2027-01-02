@@ -3,16 +3,16 @@
     "morning": "2026-12-27",
     "session": "2027-01-02",
     "poll": "2027-01-02",
-    "night": "2027-01-01",
+    "night": "2027-01-02",
     "website": "2026-12-30"
   },
   "next": {
     "morning": 5,
     "session": 1,
-    "night": 2,
+    "night": 3,
     "website": 1
   },
-  "videoNext": 44,
+  "videoNext": 45,
   "usedPolls": [
     "आपकोअभीतककुलकितनाप्रॉफिटहुआ",
     "tradingमेंआपकीसबसेबड़ीगलतीकौनसीरही",
@@ -25,6 +25,8 @@
     "tradingकेलिएदिनकाकौनसासमयपसंदहै"
   ],
   "log": [
+    "2027-01-02T16:30:04.875Z ERR Join VIP Now → vip: Bad Request: chat not found",
+    "2027-01-02T16:30:03.976Z OK Join VIP Now → public (video 13.mp4)",
     "2027-01-02T14:30:02.158Z ERR Evening poll → vip: Bad Request: chat not found",
     "2027-01-02T14:30:01.829Z OK Evening poll → public: Trading के लिए दिन का कौन-सा समय पसंद है?",
     "2027-01-02T10:15:06.622Z ERR Session reminder → vip: Bad Request: chat not found",
